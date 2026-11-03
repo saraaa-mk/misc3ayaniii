@@ -10,3 +10,6 @@ def show():
 if __name__ == "__main__":
     add("buy milk")
     show()
+
+def delete(i):
+    notes.pop(i - 1)
